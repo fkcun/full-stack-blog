@@ -1,0 +1,27 @@
+React-Node.js
+怎么生成
+1.创建项目并进入目录：
+npm create vite@latest my-app -- --template react
+cd my-app
+
+2.安装依赖：
+npm install
+
+3.安装 Tailwind CSS 及其依赖：
+npm install -D tailwindcss postcss autoprefixer
+npx tailwindcss init -p
+
+4.配置 Tailwind（编辑 tailwind.config.js）： 将 content 配置为：
+content: ["./index.html", "./src/**/*.{js,jsx,ts,tsx}"]
+
+5.在 index.css 中引入 Tailwind 指令：
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+6.启动开发服务器：
+npm run dev
+
+
+自动import页面(/components/*.jsx)
+1. npm install -D unplugin-react-components
